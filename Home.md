@@ -74,7 +74,7 @@ which may be issing something.
 <ul>
 <li>Multiple instances of the active vertex shader execute in parallel for the vertex data that you specified.</li>
 <li>The vertex shader outputs a coordinate in clip space and possibly other varying data, such as UV coordinates.</li>
-<li>Point, line and triangle primatives are assembled with vertices in clip space coordinates.</li>
+<li>Point, line and triangle primitives are assembled with vertices in clip space coordinates.</li>
 <li>Primitives that completely lie outside of the box with corners (-1, -1, -1) and (1, 1, 1) are discarded.</li>
 <li>The remaining primitives are rasterized into fragments and their corresponding varying variables are computed.</li>
 <li>Multiple instances of the active fragment shader execute in parallel for the resulting fragments.</li>
