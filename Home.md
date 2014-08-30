@@ -22,12 +22,6 @@ Overview of <a href="http://caniuse.com/webgl">support for WebGL</a>.
 </p>
 
 <p>
-To integrate Dart within a C++ program,
-see <a href="https://www.dartlang.org/articles/native-extensions-for-standalone-dart-vm/">Native 
-Extensions for the Standalone Dart VM</a>.
-</p>
-
-<p>
 <a href="http://open.gl/">OpenGL tutorial for standalone Desktop programs</a>
 </p>
 
