@@ -1,3 +1,5 @@
+[[Research]]
+
 | Deadline |      Activity      | Points | Notes |
 |----------|--------------------|--------|-------|
 | Jan 14   | [[Dart]]           | 20     |       |
