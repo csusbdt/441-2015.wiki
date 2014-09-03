@@ -1,4 +1,8 @@
+I'm thinking about using [Phaser](https://github.com/photonstorm/phaser) to develop HTML5 games.
+
 [[Research]]
+
+I'll probably abandon the following progression:
 
 | Deadline |      Activity      | Points | Notes |
 |----------|--------------------|--------|-------|
