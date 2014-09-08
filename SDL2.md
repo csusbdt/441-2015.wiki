@@ -1,0 +1,32 @@
+## Overview
+
+Simple DirectMedia Layer (SDL) is a free, open source library that simplifies cross-platform development. In this course, we will use SDL 2.0.
+
+> Most tutorials and articles on the Web deal with SDL 1.2. There are significant differences between SDL 1.2 and 2.0, so keep this in mind.
+
+## Setup
+
+To test that SDL is set up correctly in your development environment,
+and to learn about the message box feature, 
+try to build and run the following trivial program.
+
+~~~
+// main.cpp
+#include "SDL.h"
+
+int main(int argc, char * argv[]) {
+    SDL_ShowSimpleMessageBox(
+        SDL_MESSAGEBOX_INFORMATION,
+        "Hello Program",
+        "Hello SDL",
+        NULL);
+    return 0;
+}
+~~~
+
+On mac, the following command builds main.cpp and then, if there are no errors, launches it.
+
+    c++ `sdl2-config --libs --cflags` -framework OpenGL *.cpp &amp;&amp; ./a.out
+
+
+    
