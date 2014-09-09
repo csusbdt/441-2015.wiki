@@ -4,7 +4,7 @@ Simple DirectMedia Layer (SDL) is a free, open source library that simplifies cr
 
 > Most tutorials and articles on the Web deal with SDL 1.2. There are significant differences between SDL 1.2 and 2.0, so keep this in mind.
 
-## Test
+## Test Development Environment
 
 To test that SDL is set up correctly in your development environment,
 and to learn about the message box feature, 
@@ -28,4 +28,7 @@ On mac, the following command builds main.cpp and then, if there are no errors, 
 
     c++ `sdl2-config --libs --cflags` -framework OpenGL *.cpp &amp;&amp; ./a.out
 
-## 
+You can also look at [more detailed instructions from last year](http://csusbdt.github.io/441-2014/sdl.html).
+
+## Create an Application Window
+
