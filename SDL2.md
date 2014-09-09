@@ -36,3 +36,5 @@ You can also look at [more detailed instructions from last year](http://csusbdt.
 
 Develop your program so that it creates an application window and enters into an event processing loop.  The application should terminate when the user closes the application window.
 
+## Step 3: Add Shader-based Code to Render a Rectangle
+
