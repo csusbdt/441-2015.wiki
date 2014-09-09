@@ -4,6 +4,8 @@ Simple DirectMedia Layer (SDL) is a free, open source library that simplifies cr
 
 > Most tutorials and articles on the Web deal with SDL 1.2. There are significant differences between SDL 1.2 and 2.0, so keep this in mind.
 
+While you develop your code, decide on code style conventions and adhere to them consistently.  See [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.html) for an example of documented code conventions.  You don't need to document your conventions, but your code must show that you are following reasonable and logical conventions.
+
 ## Step 1: Setup and Test Development Environment
 
 To test that SDL is set up correctly in your development environment,
