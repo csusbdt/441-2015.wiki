@@ -38,3 +38,4 @@ Develop your program so that it creates an application window and enters into an
 
 ## Step 3: Add Shader-based Code to Render a Rectangle
 
+See [OpenGL Tutorial](http://open.gl/).
