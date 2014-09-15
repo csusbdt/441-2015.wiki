@@ -3,7 +3,7 @@
 
 [[Research]]
 
-I'll probably abandon the following progression:
+I'll probably abandon the following progression, or include it in another format:
 
 | Deadline |      Activity      | Points | Notes |
 |----------|--------------------|--------|-------|
@@ -82,3 +82,7 @@ which may be issing something.
 <li>The fragment shader either discards the fragment or outputs an RGBA color value.</li>
 <li>If enabled, fragments with the same position are blended.</li>
 </ul>
+
+## Node.js Notes
+
+* See [description of Nagle Algorithm, starting at 17:00](http://youtu.be/jsiqvXi3qSA?t=17m1s).
