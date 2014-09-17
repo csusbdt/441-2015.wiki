@@ -1,5 +1,13 @@
+## Javascript
+
 * I'm thinking about using [Phaser](https://github.com/photonstorm/phaser) to develop HTML5 games.
 * I'm also thinking about [Stencyl](http://www.stencyl.com/).
+
+## SDL
+
+* [State of the Art Game Objects](http://gbgames.com/blog/2010/10/state-of-the-art-game-objects/)
+* [Phil Hassey](http://www.philhassey.com/blog/category/development/)
+
 
 [[Research]]
 
