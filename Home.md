@@ -8,7 +8,7 @@
 
 * [State of the Art Game Objects](http://gbgames.com/blog/2010/10/state-of-the-art-game-objects/)
 * [Phil Hassey](http://www.philhassey.com/blog/category/development/)
-
+* [Data-Oriented Design (Or Why You Might Be Shooting Yourself in The Foot With OOP)](http://gamesfromwithin.com/data-oriented-design)
 
 [[Research]]
 
