@@ -25,6 +25,22 @@ I'll probably abandon the following progression, or include it in another format
 | Jan 27   | [[Point Light]]    | 20     |       |
 | Jan 30   | [[UI]]             | 20     |       |
 
+Here is a possible version:
+
+| Deadline |      Activity      | Points | Notes |
+|----------|--------------------|--------|-------|
+|          |  Hello SDL2        |        |  Build environment     |
+|          |  Clip Space        |        |       |
+|          |  Textures          |        |       |
+|          |  Fonts             |        |       |
+|          |  Animation Loop    |        |       |
+|          |  Point Light       |        |       |
+|          |  UI                |        |  Button primitive     |
+|          |  Sound and Music   |        |  SDL_Mixer     |
+|          |  Physics           |        |  Box2D     |
+|          |  Scripting         |        |  Lua     |
+
+
 <p>
 <a href="http://www.twitch.tv/notch/b/487318324">Making a game from scratch in 48 hours</a>
 </p>
