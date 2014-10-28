@@ -6,6 +6,8 @@ There is a [list of Phaser tutorials](http://www.lessmilk.com/phaser-tutorial/).
 
 ## Activities
 
+* Use Git to clone the phaser project.
+* Install Node.  Test static Web server.
 * Read and do [How to Learn the Phaser HTML5 Game Engine](http://gamedevelopment.tutsplus.com/articles/how-to-learn-the-phaser-html5-game-engine--gamedev-13643).
 
 ## Notes
