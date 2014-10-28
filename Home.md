@@ -1,5 +1,7 @@
 ## Javascript
 
+See [[Ph-Start]].
+
 * [Phaser](https://github.com/photonstorm/phaser) is a library to develop HTML5 games.
    * [How to Learn the Phaser HTML5 Game Engine](http://gamedevelopment.tutsplus.com/articles/how-to-learn-the-phaser-html5-game-engine--gamedev-13643)
    * [Phaser Game Loop](http://www.html5gamedevs.com/topic/1372-phaser-function-order-reserved-names-and-special-uses/)
