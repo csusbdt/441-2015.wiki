@@ -4,9 +4,9 @@
 
 There is a [list of Phaser tutorials](http://www.lessmilk.com/phaser-tutorial/).
 
-## Instructions
+## Activities
 
-Read and do [How to Learn the Phaser HTML5 Game Engine](http://gamedevelopment.tutsplus.com/articles/how-to-learn-the-phaser-html5-game-engine--gamedev-13643).
+* Read and do [How to Learn the Phaser HTML5 Game Engine](http://gamedevelopment.tutsplus.com/articles/how-to-learn-the-phaser-html5-game-engine--gamedev-13643).
 
 ## Notes
 
