@@ -11,4 +11,5 @@ Read and do [How to Learn the Phaser HTML5 Game Engine](http://gamedevelopment.t
 ## Notes
 
 * [Phaser Game Loop](http://www.html5gamedevs.com/topic/1372-phaser-function-order-reserved-names-and-special-uses/)
+* Wrap into a desktop application with [node-webkit](https://github.com/rogerwang/node-webkit).
 
