@@ -78,3 +78,38 @@ Create an index file that points into your experiments.
 </body>
 </html>
 ~~~
+
+Run the server.
+
+    cd ~/441
+    node server.js
+
+Test in your browser by going to [[http://localhost:5000/]].
+
+## Experiment with Loading an Image
+
+Create folder `~/441/load-an-image`.
+Within this folder, create `index.html` with the following contents.
+
+~~~
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Tiled</title>
+  <script src="../phaser.js"></script>
+  <script src="game.js"></script>
+</head>
+<body>
+</body>
+</html>
+~~~
+
+Copy a non-compressed version of phaser into the root of your repository.
+
+    cp ~/phaser/build/phaser.js ~/441/
+
+Copy the code for the _load an image_ Phaser example into `~/441/load-an-image/game.js`
+Add an image to ~/441/load-an-image/ and modify game.js so that it loads that image.
+
+Test that your experimental code runs.
+
