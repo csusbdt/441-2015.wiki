@@ -12,7 +12,7 @@ I will assume this to be ~/phaser in these instructions but you can use a differ
     git clone https://github.com/photonstorm/phaser.git
     git clone https://github.com/photonstorm/phaser-examples
 
-## Install Webserver
+## Set Up a Webserver for Running Phaser Examples
 
 To run Phaser games, you need to run a web server on your machine.
 I will show how to run a web server with Nodejs; however, you can use any web server you want.
@@ -50,4 +50,31 @@ Run the server.
 
 Test that you can run the examples in a browser by going to [[http://localhost:4000]].
 
-* Install Node.  Test static Web server.
+## Set Up a Webserver for Testing your Experiments
+
+Create `~/441/server.js` with the same content as above except change the port number from 4000 to 5000.
+Therefore, you will access the phaser examples through port 4000 and your experiments will through port 5000.
+
+Install the st module.
+    cd ~/441
+    npm install st
+
+Create an index file that points into your experiments.
+
+~~~
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Experiments</title>
+</head>
+<body>
+
+<h2><a href="">Load an image</a></h2>
+
+<ul>
+<li>Loaded an alternative image.</li>
+</ul>
+
+</body>
+</html>
+~~~
