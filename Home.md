@@ -22,7 +22,7 @@ I'll probably abandon the following progression, or include it in another format
 | Jan 27   | [[Point Light]]    | 20     |       |
 | Jan 30   | [[UI]]             | 20     |       |
 
-Here is a possible version:
+Here is a possible version, but I may not cover OpenGL.
 
 | Deadline |      Activity      | Points | Notes |
 |----------|--------------------|--------|-------|
