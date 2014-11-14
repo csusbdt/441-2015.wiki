@@ -1,6 +1,6 @@
 ## Javascript
 
-See [[Ph-Start]].
+See [[Phaser]].
 
 ## SDL
 
