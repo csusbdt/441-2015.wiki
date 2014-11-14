@@ -108,7 +108,8 @@ Copy a non-compressed version of phaser into the root of your repository.
 
     cp ~/phaser/build/phaser.js ~/441/
 
-Copy the code for the _load an image_ Phaser example into `~/441/load-an-image/game.js`
+Place the code for the _load an image_ Phaser example into a new file 
+named `~/441/load-an-image/game.js`.
 Add an image to ~/441/load-an-image/ and modify game.js so that it loads that image.
 
 Test that your experimental code runs.
