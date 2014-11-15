@@ -4,11 +4,11 @@ This activity has you experiment with the click-on-an-image example.
 In particular, you need to make the following changes to
 the click-on-an-image example code.
 
-* Have the text say "Click on an Image Example" rather than report
-  the number of time the user clicks on the image.
-* When the user clicks on the right half of the image, the image location will shift to the right by 50 pixels.
-* When the user clicks on the left half of the image, the image location will shift to the left by 50 pixels.
 * Display an image different from the example image.
+* Display the image twice, once using `anchor.set(0.5)` and the other using `anchor.set(0)`.
+* Instead of keeping track of the number of times an image is clicked, 
+  have the text report the x/y position of the mouse click.
+* Set `game.input.maxPointers` to 1 so that mouse clicks and touch events are merged into a single event handling mechanism.
 
 ## Instructions
 
@@ -29,13 +29,25 @@ Copy the click-on-an-image example code into file ~/441/click-on-an-image/game.j
 
 Modify game.js to achieve the functionality described in the above overview section.
 
+Set `game.input.maxPointers` to 1 in your code and read 
+[Phaser.Input.activePointer](http://docs.phaser.io/Phaser.Input.html#activePointer)
+to understand why this is a good setting for most games.
+
+Remove code related to counting mouse clicks because that is not needed in the program;
+do not leave it commented out for future use.
+
+Your code should be free of errors and adhere to the course readability criteria described in the syllabus.
+
 Commit changes to your 441 folder into your local and remote repositories.
 
 ## Hints
 
-The game.add.sprite function returns an instance of [Phaser.Image](http://docs.phaser.io/Phaser.Image.html).
+You need to call `game.add.sprite` twice with the same underlying image to get 2 different sprite objects.
 
-Use the [Phaser.Pointer](http://docs.phaser.io/Phaser.Pointer.html) class to obtain the mouse position.
+The Phaser.Game class contains a property named `input`, which is an instance of 
+[Phaser.Input](http://docs.phaser.io/Phaser.Input.html).
+
+Notice that the `Phaser.Game.input.activePointer` is an instance of [Phaser.Pointer](http://docs.phaser.io/Phaser.Pointer.html); use this knowledge to figure out how to obtain the mouse position of the mouse click.
 
 Use the Web developer tools of your browser to debug your code.
 
