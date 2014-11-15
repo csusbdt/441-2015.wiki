@@ -30,3 +30,11 @@ Copy the click-on-an-image example code into file ~/441/click-on-an-image/game.j
 Modify game.js to achieve the functionality described in the above overview section.
 
 Commit changes to your 441 folder into your local and remote repositories.
+
+## Hints
+
+The game.add.sprite function returns an instance of [Image](http://docs.phaser.io/Phaser.Image.html).
+
+Use the Web developer tools of your browser to debug your code.
+
+Use the `console.log` function to print information to the Javascript console window to help in debugging.
