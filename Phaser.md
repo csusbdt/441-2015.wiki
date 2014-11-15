@@ -7,6 +7,7 @@ There is a [list of Phaser tutorials](http://www.lessmilk.com/phaser-tutorial/).
 ## Activities
 
 * [Setup instructions for running and experimenting with Phaser](Ph-Setup)
+* [[Click on an Image]]
 * Read and do [How to Learn the Phaser HTML5 Game Engine](http://gamedevelopment.tutsplus.com/articles/how-to-learn-the-phaser-html5-game-engine--gamedev-13643).
   * Do the [Making Your First Phaser Game](http://www.photonstorm.com/phaser/tutorial-making-your-first-phaser-game) tutorial.
 
