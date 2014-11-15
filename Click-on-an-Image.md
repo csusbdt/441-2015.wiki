@@ -33,7 +33,9 @@ Commit changes to your 441 folder into your local and remote repositories.
 
 ## Hints
 
-The game.add.sprite function returns an instance of [Image](http://docs.phaser.io/Phaser.Image.html).
+The game.add.sprite function returns an instance of [Phaser.Image](http://docs.phaser.io/Phaser.Image.html).
+
+Use the [Phaser.Pointer](http://docs.phaser.io/Phaser.Pointer.html) class to obtain the mouse position.
 
 Use the Web developer tools of your browser to debug your code.
 
