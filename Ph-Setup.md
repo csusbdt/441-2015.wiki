@@ -95,7 +95,7 @@ Within this folder, create `index.html` with the following contents.
 <html>
 <head>
   <meta charset="UTF-8">
-  <title>Tiled</title>
+  <title>Experiments</title>
   <script src="../phaser.js"></script>
   <script src="game.js"></script>
 </head>
