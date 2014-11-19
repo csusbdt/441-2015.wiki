@@ -6,7 +6,7 @@ After you send send me your public key, I will create an empty remote repository
 I will then send you a Git command to use to create a local repository by cloning your remote repository.
 You will be able to clone on any number of computers and within any number of locations on a given computer.
 
-If you have not received your clone command yet, wait for me to send it to you.  If you don't get it with a day or two, then send me a reminder.
+If you have not received your clone command yet, wait for me to send it to you.  If you don't get it within a day or two, then send me a reminder.
 
 ## Local repository assumption
 
