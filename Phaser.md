@@ -6,7 +6,7 @@ There is a [list of Phaser tutorials](http://www.lessmilk.com/phaser-tutorial/).
 
 ## Activities
 
-* [[Send SSH Public Key]]
+* [[Setup Git]]
 * [[Git Tutorial]]
 * [[Clone Remote Repo]]
 * [[Javascript Tutorials]]
