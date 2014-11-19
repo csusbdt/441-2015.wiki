@@ -161,3 +161,5 @@ Run the following commands from a terminal window (or Git Bash Shell if you are 
     git add readability/colors.js
     git commit -m "readability"
     git push
+
+Send me an email to notify me that you have completed the assignment.
