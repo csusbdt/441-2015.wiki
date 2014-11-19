@@ -150,3 +150,14 @@ TOTAL:
 ~~~~
 
 No points will be awarded for submitted programs that do not produce the specified output, so make sure that your 2 programs run as specified in addition to passing the readability criteria.
+
+## Submitting your Work
+
+Add and commit your work into your local repository and then push to your remote repository.
+Run the following commands from a terminal window (or Git Bash Shell if you are on Windows).
+
+    cd ~/441
+    git add readability/numbers.js
+    git add readability/colors.js
+    git commit -m "readability"
+    git push
