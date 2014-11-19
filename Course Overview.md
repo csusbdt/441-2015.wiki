@@ -1,3 +1,5 @@
+## Reading
+
 This course teaches you how to create HTML5 games.
 I chose this focus for the following reasons:
 
@@ -20,6 +22,10 @@ I chose Phaser for the following reasons.
 * Phaser is being actively developed.
 * The documentation and example code are good.
 * It's under the MIT open source license.
+
+## Submitting Your Work
+
+You do not need to submit anything for this assignment.
 
 ### Abandon the following?
 
