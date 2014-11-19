@@ -11,7 +11,7 @@ Install Node.js and test that you have it installed correctly by running the fol
 
 ## Assignment folder
 
-Create a directory named __code__ in your repository to hold the work for this assignment. When you complete this assignment, the contents of this folder will be the following.
+Create a directory named __readability__ in your repository to hold the work for this assignment. When you complete this assignment, the contents of this folder will be the following.
 
     numbers.js
     colors.js
