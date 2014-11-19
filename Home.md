@@ -1,6 +1,6 @@
 ## Activities
 
-* [[Overview]]
+* [[Course Overview]]
 * [[Setup Git]]
 * [[Git Tutorial]]
 * [[Clone Remote Repo]]
