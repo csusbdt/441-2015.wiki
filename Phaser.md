@@ -10,8 +10,9 @@ There is a [list of Phaser tutorials](http://www.lessmilk.com/phaser-tutorial/).
 * Learn Javascript (codecademy or code school, etc.)
 * [Setup instructions for running and experimenting with Phaser](Ph-Setup)
 * [[Click on an Image]]
-* Other Phaser experiments based on the Phase examples ...
-* Project
+* Other Phaser experiments based on the Phase examples 
+* ...
+* Project to implement side scroller that uses the Tiled editor.
 
 ### Abandon the following?
 
