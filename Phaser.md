@@ -10,7 +10,7 @@ There is a [list of Phaser tutorials](http://www.lessmilk.com/phaser-tutorial/).
 * Learn Javascript (codecademy or code school, etc.)
 * [Setup instructions for running and experimenting with Phaser](Ph-Setup)
 * [[Click on an Image]]
-* [[Move an Image]] DO THIS  implement update and if (image.body.x > game.width) {
+* [[Move an Image]]
 * [[Image Follow Input]]
 * Other Phaser experiments based on the Phase examples 
 * ...
