@@ -5,6 +5,7 @@
 * [[Git Tutorial]]
 * [[Clone Remote Repo]]
 * [[Javascript Tutorials]]
+* [[Readability]]
 * [[Phaser Examples]]
 * [[Load an Image]]
 * [[Click on an Image]]
