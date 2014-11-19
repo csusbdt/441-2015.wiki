@@ -6,6 +6,7 @@
 * [[Clone Remote Repo]]
 * [[Javascript Tutorials]]
 * [[Phaser Examples]]
+* [[Load an Image]]
 * [Setup instructions for running and experimenting with Phaser](Ph-Setup)
 * [[Click on an Image]]
 * [[Move an Image]]
