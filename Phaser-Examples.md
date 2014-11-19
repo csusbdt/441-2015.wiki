@@ -19,11 +19,6 @@ Do the following from a terminal window.  (Use Git Bash Shell on Windows.)
 To run Phaser games, you need to run a web server on your machine.
 In this course, we will use Node.js to create a server.
 
-Install Node.js and test that you have it installed correctly by running the following from a terminal window.
-(Under windows, use a normal terminal window; not the Git Bash Shell.)
-
-    node --version
-
 Install the `st` module relative to your home directory.
 The following command will create a folder named node-modules and add
 the st module to it.  This will be visible to all Node.js programs launched from under
