@@ -6,8 +6,10 @@ There is a [list of Phaser tutorials](http://www.lessmilk.com/phaser-tutorial/).
 
 ## Activities
 
-* Git assignment
-* Learn Javascript (codecademy or code school, etc.)
+* [[Send SSH Public Key]]
+* [[Git Tutorial]]
+* [[Clone Remote Repo]]
+* [[Javascript Tutorials]]
 * [Setup instructions for running and experimenting with Phaser](Ph-Setup)
 * [[Click on an Image]]
 * [[Move an Image]]
