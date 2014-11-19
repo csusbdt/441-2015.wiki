@@ -26,3 +26,17 @@ function update () {
         sprite.body.velocity.set(0);
     }  
 }
+
+
+## Submitting Your Work
+
+Add and commit your work into your local repository and then push to your remote repository.
+
+    cd ~/441
+    git add index.html
+    git add phaser.js
+    git add image-follow-input
+    git commit -m "image-follow-input"
+    git push
+
+Send me an email to notify me when you have completed the assignment.
