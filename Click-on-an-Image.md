@@ -38,8 +38,6 @@ do not leave it commented out for future use.
 
 Your code should be free of errors and adhere to the course readability criteria described in the syllabus.
 
-Commit changes to your 441 folder into your local and remote repositories.
-
 ## Hints
 
 You need to call `game.add.sprite` twice with the same underlying image to get 2 different sprite objects.
@@ -52,3 +50,16 @@ Notice that the `Phaser.Game.input.activePointer` is an instance of [Phaser.Poin
 Use the Web developer tools of your browser to debug your code.
 
 Use the `console.log` function to print information to the Javascript console window to help in debugging.
+
+## Submitting Your Work
+
+Add and commit your work into your local repository and then push to your remote repository.
+
+    cd ~/441
+    git add index.html
+    git add phaser.js
+    git add click-on-an-image
+    git commit -m "click-on-an-image"
+    git push
+
+Send me an email to notify me when you have completed the assignment.
