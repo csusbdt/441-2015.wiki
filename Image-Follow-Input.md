@@ -1,32 +1,26 @@
-Have the image move in the direction of the mouse when the mouse is clicked.
-Halt the image when it arrives at the clicked point.
+## Overview
 
-function create() {
-    game.physics.startSystem(Phaser.Physics.ARCADE);
-    sprite = game.add.sprite(game.world.centerX, game.world.centerY, 'phaser');
-    sprite.anchor.set(0.5);
-    game.physics.arcade.enable(sprite);
+This activity has you experiment with the image-follow-input example.
+In particular, you need to make the following changes to the image-follow-input example code.
 
-    game.input.onDown.add(listener);
-}
+* Display an image different from the example image.
+* Set `game.input.maxPointers` to 1 so that mouse clicks and touch events are merged into a single event handling mechanism.
+* Have the image move in the direction of the mouse when the mouse is clicked.
+* Halt the image when it arrives at the clicked point.
 
-function listener() {
-        x = game.input.activePointer.clientX;
-        y = game.input.activePointer.clientY;
-}
+## Instructions
 
-function update () {
-    //  If the sprite is > 8px away from the pointer then let's move to it
-    if (game.physics.arcade.distanceToXY(sprite, x, y) > 8)
-    {   
-        game.physics.arcade.moveToXY(sprite, x, y, 300);
-    }   
-    else
-    {
-        sprite.body.velocity.set(0);
-    }  
-}
+Setup your development environment similarly to the other Phaser experiments;
+edit ~/441/index.html to include a link to the new image-follow-input folder and
+create folder ~/441/image-follow-input to contain the files for this activity.
 
+Your code should be free of errors and adhere to the course readability criteria described in the syllabus.
+
+## Hints
+
+Use what you learned in the click-an-image experiment to get the x-y coordinates of the mouse click.
+
+Look for useful functions in the [Phaser.Physics.Arcade](http://docs.phaser.io/Phaser.Physics.Arcade.html) class.
 
 ## Submitting Your Work
 
