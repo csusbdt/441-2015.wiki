@@ -3,7 +3,7 @@
 The purpose of this activity is to jump start your learning of Javascript
 by using interactive tutorials from Codecademy.
 
-## Instructions
+## Tutorials
 
 Complete the following courses within [Codecademy's Javascript track](http://www.codecademy.com/tracks/javascript).
 
