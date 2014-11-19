@@ -22,7 +22,7 @@ Edit ~/441/index.html to include a link to the new click-on-an-image folder.
 Copy the index.html file from the load-an-image folder into the click-on-an-image folder.
 We will reuse this HTML document over and over again in our experiments.
 
-Copy the image from your load-an-image experimentation folder or some new image
+Copy the image from your load-an-image folder or some new image
 into the click-on-an-image folder. 
 
 Copy the click-on-an-image example code into file ~/441/click-on-an-image/game.js.
