@@ -138,3 +138,7 @@ Use your real name so I can recognize you more easily.
     git config --global user.email you@example.com
 
 You only need to do the above once (for each computer you work on).
+
+## Submitting Your Work
+
+The only thing you need to send me in this assignment is a copy of your ssh public key.
