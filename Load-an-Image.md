@@ -1,8 +1,22 @@
+## Overview
+
+This activity has you experiment with the load-an-image example.
+In particular, you need to make the following changes to
+the load-an-image example code.
+
+* Display an image different from the example image.
 
 ## Set Up a Webserver for Testing your Experiments
 
-Create `~/441/server.js` with the same content as above except change the port number from 4000 to 5000.
-Therefore, you will access the phaser examples through port 4000 and your experiments in the 441 folder through port 5000.
+Create `~/441/server.js` with the following contents. 
+This is the same code that we used for serving the Phaser examples 
+except that we have changed the port number from 4000 to 5000.
+Therefore, you will access the phaser examples through port 4000 
+and your experiments in the 441 folder through port 5000.
+
+~~~
+~~~
+
 
 Create an index file that points into your experiments and summarizes your experiments.
 
