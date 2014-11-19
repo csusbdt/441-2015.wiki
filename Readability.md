@@ -2,6 +2,13 @@
 
 The purpose of this assignment is to practice applying the source code readability criteria in the syllabus. This will help you get into the habit of following patterns that improve the readability of your code.
 
+## Install Node.js
+
+Install Node.js and test that you have it installed correctly by running the following from a terminal window.
+(Under windows, use a normal terminal window; not the Git Bash Shell.)
+
+    node --version
+
 ## Assignment folder
 
 Create a directory named __code__ in your repository to hold the work for this assignment. When you complete this assignment, the contents of this folder will be the following.
