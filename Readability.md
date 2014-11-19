@@ -16,9 +16,7 @@ Create a directory named __code__ in your repository to hold the work for this a
     numbers.js
     colors.js
 
-## Instructions
-
-### numbers.js
+## numbers.js
 
 The following code is a Node.js program that prints the first 100 prime numbers. Place this code in a file named numbers.js and verify that it runs as expected.  You can run the program by entering ```node numbers.js``` on the command line.
 
@@ -54,7 +52,7 @@ __Go back to the syllabus and study the readability criteria carefully.__
 
 There are more efficient algorithms to accomplish prime number detection than the algorithm used in the code. However, this is not a readability issue, so improving the prime detection algorithm is not required for this assignment. However, you can do this if you want to, just make sure the resulting code satisfies the readability criteria.
 
-### Grading Rubric
+__Grading Rubric__
 
 I will use the following rubric to compute your grade on numbers.js.
 
@@ -87,7 +85,7 @@ Spelling:
 TOTAL:
 ~~~~
 
-### colors.js
+## colors.js
 
 Create a file named colors.js that outputs an HTML document 
 that lists 100 random colors.  The generated document should look like
