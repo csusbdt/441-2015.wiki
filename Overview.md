@@ -21,7 +21,6 @@ I chose Phaser for the following reasons.
 * The documentation and example code are good.
 * It's under the MIT open source license.
 
-<strike>
 ### Abandon the following?
 
 Here is a [list of Phaser tutorials](http://www.lessmilk.com/phaser-tutorial/) that I have not looked at yet.
@@ -34,4 +33,3 @@ See [[Phaser]].
 ## Notes
 
 * [Phaser Game Loop](http://www.html5gamedevs.com/topic/1372-phaser-function-order-reserved-names-and-special-uses/)
-</strike>
