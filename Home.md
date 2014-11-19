@@ -1,12 +1,14 @@
-## Articles
+## Activities
 
-* [Article on marketing HTML5 games](http://www.photonstorm.com/game-development/business/insert-coin-to-continue-the-html5-game-sponsorship-market)
-* [Buy and sell HTML5 game licenses](http://www.marketjs.com/)
-
-## Javascript
-
-See [[Phaser]].
-
-## Node.js Notes
-
-* See [description of Nagle Algorithm, starting at 17:00](http://youtu.be/jsiqvXi3qSA?t=17m1s).
+* [[Overview]]
+* [[Setup Git]]
+* [[Git Tutorial]]
+* [[Clone Remote Repo]]
+* [[Javascript Tutorials]]
+* [Setup instructions for running and experimenting with Phaser](Ph-Setup)
+* [[Click on an Image]]
+* [[Move an Image]]
+* [[Image Follow Input]]
+* Other Phaser experiments based on the Phase examples 
+* ...
+* Project to implement side scroller that uses the Tiled editor.
