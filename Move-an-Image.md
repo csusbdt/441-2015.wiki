@@ -15,8 +15,6 @@ create folder ~/441/move-an-image to contain the files for this activity.
 
 Your code should be free of errors and adhere to the course readability criteria described in the syllabus.
 
-Commit changes to your 441 folder into your local and remote repositories.
-
 ## Hints
 
 Use what you learned in the click-an-image experiment to get the x-y coordinates of the mouse click.
@@ -24,3 +22,16 @@ Use what you learned in the click-an-image experiment to get the x-y coordinates
 Look for useful functions in the [Phaser.Physics.Arcade](http://docs.phaser.io/Phaser.Physics.Arcade.html) class.
 
 The property `game.width` is the width of the game world.
+
+## Submitting Your Work
+
+Add and commit your work into your local repository and then push to your remote repository.
+
+    cd ~/441
+    git add index.html
+    git add phaser.js
+    git add move-an-image
+    git commit -m "move-an-image"
+    git push
+
+Send me an email to notify me when you have completed the assignment.
