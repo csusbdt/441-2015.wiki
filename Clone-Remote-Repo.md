@@ -14,11 +14,11 @@ In the course web pages, I assume that you have cloned your remote repository in
 
 The folder `~/441` is called a _working folder_ because it contains a subfolder named `.git` -- which is actually your local repository -- along with the files and folders that comprise the branch you have currently checked out.
 
-## Submitting Your Work
+## Pushing Changes
 
 Each assignment normally asks you to create a new folder within your repository to store the files associated with the assignment.  After completing the assignment, you should add and commit new files into your local repository and then push changes to your remote repository.
 
-## How do I know that my push operation worked?
+__How do I know that my push operation worked?__
 
 It is simple to check that your push operation worked.
 Make a new temporary directory somewhere in your file system
@@ -26,3 +26,7 @@ but not inside your working folder.  Then run the clone command again.
 What you get from this clone operation is what is currently in your remote repository.
 
 You can delete this temporary clone of your repository after you are finished checking its contents.
+
+## Submitting Your Work
+
+You do not need to submit anything for this assignment.
