@@ -7,6 +7,8 @@ In particular, you need to make the following changes to the example code.
 * Have the image move to a random destination in the world.
 * Each time the image arrives at its destination,
   have the image move to a new random point in the world.
+* Each time you set a new destination for the image,
+  use a random number of milliseconds in [1000, 3000] for the move animation.
 
 ## Instructions
 
