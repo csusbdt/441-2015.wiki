@@ -13,3 +13,9 @@
 * [[Image Follow Input]]
 * ...
 * Project that uses the Tiled editor.
+
+## Links
+
+* [Phaser Examples](http://localhost:4000/)
+* [Your Experiments](http://localhost:5000/)
+* [Phaser Documentation](http://docs.phaser.io/)
