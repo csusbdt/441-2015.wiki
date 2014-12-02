@@ -4,7 +4,7 @@ This activity has you experiment with the tween-an-image example.
 In particular, you need to make the following changes to the example code.
 
 * Display an image different from the example image.
-* Have the image tween to a random point in the world.
+* Have the image move to a random destination in the world.
 * Each time the image arrives at its destination,
   have the image move to a new random point in the world.
 
