@@ -26,6 +26,8 @@ Your code should be free of errors and adhere to the course readability criteria
 
 Study the documentation for the [Phaser.Tween](http://docs.phaser.io/Phaser.Tween.html) class.
 
+Study the documentation for [Math.random](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random).
+
 ## Submitting Your Work
 
 Add and commit your work into your local repository and then push to your remote repository.
