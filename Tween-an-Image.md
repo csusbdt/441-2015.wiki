@@ -8,7 +8,10 @@ In particular, you need to make the following changes to the example code.
 * Each time the image arrives at its destination,
   have the image move to a new random point in the world.
 * Each time you set a new destination for the image,
-  use a random number of milliseconds in [1000, 3000] for the move animation.
+  generate a random number of milliseconds from U[1000, 3000] for the move animation.
+
+Definition: U[a, b] is the uniform random variable on the interval [a, b],
+which means that points generated from U[a, b] are equally likely.
 
 ## Instructions
 
