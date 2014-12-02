@@ -12,6 +12,7 @@
 * [[Move an Image]]
 * [[Image Follow Input]]
 * [[Tween an Image]]
+* [[Animation Events]]
 * ...
 * Project that uses the Tiled editor.
 
