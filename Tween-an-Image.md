@@ -32,11 +32,4 @@ Study the documentation for [Math.random](https://developer.mozilla.org/en-US/do
 
 Add and commit your work into your local repository and then push to your remote repository.
 
-    cd ~/441
-    git add index.html
-    git add phaser.js
-    git add tween-an-image
-    git commit -m "tween-an-image"
-    git push
-
 Send me an email to notify me when you have completed the assignment.
