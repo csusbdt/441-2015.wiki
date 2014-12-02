@@ -10,9 +10,9 @@ In particular, you need to make the following changes to the example code.
 * Each time you set a new destination for the image,
   generate a random number of milliseconds from U[1000, 3000] for the move animation.
 
-__Definition:__ U[a, b] is the uniform random variable on the interval [a, b],
-which means that points generated from U[a, b] are greater than or equal to a
-and less than or equal to b and are equally likely.
+__Definition:__ _U[a, b]_ is the uniform random variable on the interval _[a, b]_,
+which means that points generated from _U[a, b]_ are greater than or equal to _a_
+and less than or equal to _b_ and are equally likely.
 
 ## Instructions
 
