@@ -26,7 +26,7 @@ To avoid a sudden jump in the image position when flipping, set the sprite ancho
 
     mummy.anchor.set(0.5);
 
-Study the documentation for the [Phaser.Tween](http://docs.phaser.io/Phaser.Tween.html) class.
+Study the relevant Phaser classes in the documentation.
 
 ## Submitting Your Work
 
