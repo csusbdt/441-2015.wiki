@@ -22,6 +22,10 @@ You can flip a sprite named mummy relative to the x-axis with the following code
 
     mummy.scale.x *= -1;
 
+To avoid a sudden jump in the image position when flipping, set the sprite anchor to the center of the image.
+
+    mummy.anchor.set(0.5);
+
 Study the documentation for the [Phaser.Tween](http://docs.phaser.io/Phaser.Tween.html) class.
 
 ## Submitting Your Work
