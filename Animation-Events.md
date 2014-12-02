@@ -18,6 +18,10 @@ Your code should be free of errors and adhere to the course readability criteria
 
 ## Hints
 
+You can flip a sprite named mummy relative to the x-axis with the following code:
+
+    mummy.scale.x *= -1;
+
 Study the documentation for the [Phaser.Tween](http://docs.phaser.io/Phaser.Tween.html) class.
 
 ## Submitting Your Work
