@@ -11,7 +11,8 @@ In particular, you need to make the following changes to the example code.
   generate a random number of milliseconds from U[1000, 3000] for the move animation.
 
 __Definition:__ U[a, b] is the uniform random variable on the interval [a, b],
-which means that points generated from U[a, b] are equally likely.
+which means that points generated from U[a, b] are greater than or equal to a
+and less than or equal to b and are equally likely.
 
 ## Instructions
 
