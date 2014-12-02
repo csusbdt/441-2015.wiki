@@ -19,5 +19,5 @@
 * [Phaser Examples](http://localhost:4000/)
 * [Your Experiments](http://localhost:5000/)
 * [Phaser Documentation](http://docs.phaser.io/)
-* [Phaser.GameObjectFactory](http://docs.phaser.io/Phaser.GameObjectFactory.html) (Type of `game.add`.)
+* [Phaser.GameObjectFactory](http://docs.phaser.io/Phaser.GameObjectFactory.html) (`game.add`)
 
