@@ -26,16 +26,3 @@ I chose Phaser for the following reasons.
 ## Submitting Your Work
 
 You do not need to submit anything for this assignment.
-
-### Abandon the following?
-
-Here is a [list of Phaser tutorials](http://www.lessmilk.com/phaser-tutorial/) that I have not looked at yet.
-
-See [[Phaser]].
-
-* Read and do [How to Learn the Phaser HTML5 Game Engine](http://gamedevelopment.tutsplus.com/articles/how-to-learn-the-phaser-html5-game-engine--gamedev-13643).
-  * Do the [Making Your First Phaser Game](http://www.photonstorm.com/phaser/tutorial-making-your-first-phaser-game) tutorial.
-
-## Notes
-
-* [Phaser Game Loop](http://www.html5gamedevs.com/topic/1372-phaser-function-order-reserved-names-and-special-uses/)
