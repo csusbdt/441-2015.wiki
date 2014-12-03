@@ -1,23 +1,20 @@
 ## Activities
 
 1. [[Course Overview]]
-1. [[Setup Git]]
-
-other
-
-* [[Git Tutorial]]
-* [[Clone Remote Repo]]
-* [[Javascript Tutorials]]
-* [[Readability]]
-* [[Phaser Examples]]
-* [[Load an Image]]
-* [[Click on an Image]]
-* [[Move an Image]]
-* [[Image Follow Input]]
-* [[Tween an Image]]
-* [[Animation Events]]
-* ...
-* Project that uses the Tiled editor.
+2. [[Setup Git]]
+3. [[Git Tutorial]]
+4. [[Clone Remote Repo]]
+5. [[Javascript Tutorials]]
+6. [[Readability]]
+7. [[Phaser Examples]]
+8. [[Load an Image]]
+9. [[Click on an Image]]
+10. [[Move an Image]]
+11. [[Image Follow Input]]
+12. [[Tween an Image]]
+13. [[Animation Events]]
+14. ...
+15. Project that uses the Tiled editor.
 
 ## Links
 
