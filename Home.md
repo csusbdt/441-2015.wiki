@@ -1,7 +1,9 @@
 ## Activities
 
-1 [[Course Overview]]
-1 [[Setup Git]]
+1. [[Course Overview]]
+2. [[Setup Git]]
+
+other
 
 * [[Git Tutorial]]
 * [[Clone Remote Repo]]
