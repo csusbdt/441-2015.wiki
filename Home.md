@@ -1,7 +1,7 @@
 ## Activities
 
 1. [[Course Overview]]
-2. [[Setup Git]]
+1. [[Setup Git]]
 
 other
 
