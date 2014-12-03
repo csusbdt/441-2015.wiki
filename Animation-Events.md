@@ -4,8 +4,9 @@ This activity has you experiment with the animation-events example.
 In particular, you need to make the following changes to the example code.
 
 * Change the code so that it doesn't draw any text to the screen.
-* Have the mummy walk for 3 loops of the walk animation,
-  then have the mummy turn around and walk in the other direction for 3 loops.
+* Have the mummy walk for 3 loops of the walk animation facing right,
+  then have the mummy walk for 3 loops of animation facing left.
+  Repeat this process for ever.
 * Synchronize movement of the background so that it looks like the mummy is walking through the scene.
 
 ## Instructions
