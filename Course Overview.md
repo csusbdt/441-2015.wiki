@@ -23,6 +23,16 @@ I chose Phaser for the following reasons.
 * The documentation and example code are good.
 * It's under the MIT open source license.
 
+## How to submit work
+
+In general, each assignment in the course will correspond to a folder in your git repository.
+You submit work by pushing this assignment folder into your remote Git repository
+and then sending me an email to let me know you are submitting the assignment.
+
+I will keep track of your progress in this course with a 
+[grade sheet](https://docs.google.com/spreadsheet/pub?key=0Aq3la2PXzB0YdE1jZWVPNVVSQWlQdzhwdHUxaGlOVUE&single=true&gid=1&output=html),
+which has a public view that you can check to see your progress.
+
 ## Submitting Your Work
 
 You do not need to submit anything for this assignment.
