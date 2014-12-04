@@ -94,7 +94,7 @@ with the following; after doing this, copy the text in the terminal window and p
 Under Windows, you can copy the contents of the public key file with the following command;
 paste this into an email to me.
 
-    CLIP < ~/.ssh/id_rsa.pub
+    clip < ~/.ssh/id_rsa.pub
 
 What you send to me will look like the following.
 
