@@ -42,7 +42,7 @@ which has a public view that you can check to see your progress.
 ## Plagiarism
 
 You should do the coding assignments on your own without copying code from other students or outside sources.
-If you see perceive a situation where you think it is OK to embed the work of another in your program,
+If you see a situation where you think it is OK to embed the work of another in your program,
 than include a note in your source code that identifies the source of the code and send me an email
 to check whether this is acceptable for the purpose of completing an assignment.
 
