@@ -13,8 +13,9 @@
 11. [[Image Follow Input]]
 12. [[Tween an Image]]
 13. [[Animation Events]]
-14. ...
-15. Project that uses the Tiled editor.
+14. [[Platformer Basics]]
+15. ...
+16. Project that uses the Tiled editor.
 
 ## Links
 
