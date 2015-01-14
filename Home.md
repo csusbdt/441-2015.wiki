@@ -14,9 +14,9 @@
 12. [[Tween an Image]]
 13. [[Animation Events]]
 14. [[Platformer Basics]]
-~~~ 15. [[Create from Objects]] ~~~
+15. ~~ [[Create from Objects]] ~~
 15. [[Space Invaders]]
-~~~16. Project that uses the Tiled editor.~~~
+16. ~~ Project that uses the Tiled editor. ~~
 
 ## Links
 
