@@ -13,10 +13,10 @@
 11. [[Image Follow Input]]
 12. [[Tween an Image]]
 13. [[Animation Events]]
-14. [[Platformer Basics]]
-15. ~~ [[Create from Objects]] ~~
+14. [[Platformer Basics]]  Optional
+15. [[Create from Objects]] Optional
 15. [[Space Invaders]]
-16. ~~ Project that uses the Tiled editor. ~~
+16. more changes to space invaders
 
 ## Links
 
