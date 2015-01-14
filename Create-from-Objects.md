@@ -4,8 +4,7 @@ This activity has you experiment with the create-from-objects example.
 In particular, you need to make the following changes to the example code.
 
 * Allow the player to pass through tiles.
-* While the player passes through tiles, reduce the speed by 50% to simulate friction.
-* While the player passes through tiles, play a sound loop.
+* While the player passes through a tile, reduce the speed by 50% to simulate friction and play a sound loop.
 
 ## Instructions
 
