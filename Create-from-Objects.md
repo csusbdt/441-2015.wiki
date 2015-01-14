@@ -3,8 +3,9 @@
 This activity has you experiment with the create-from-objects example.
 In particular, you need to make the following changes to the example code.
 
-* ?
-* ?
+* Allow the player to pass through tiles.
+* While the player passes through tiles, reduce the speed by 50% to simulate friction.
+* While the player passes through tiles, play a sound loop.
 
 ## Instructions
 
@@ -17,6 +18,8 @@ Your code should be free of errors and adhere to the course readability criteria
 ## Hints
 
 Study the [Phaser.Physics.Arcade](http://docs.phaser.io/Phaser.Physics.Arcade.html) class.
+
+Study the Audio Sprite example and use a sound from there.
 
 ## Submitting Your Work
 
