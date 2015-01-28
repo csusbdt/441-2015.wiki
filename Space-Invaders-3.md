@@ -3,7 +3,7 @@
 This activity add modifications to your solution to the space-invaders-2 assignment.
 In particular, you need to make the following change.
 
-* Allow the player ship to move forward.
+* Change the control keys from arrow keys to AWSD.
 
 ## Instructions
 
