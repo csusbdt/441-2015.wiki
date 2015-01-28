@@ -3,7 +3,26 @@
 This activity has you experiment with the space-invaders example.
 In particular, you need to make the following changes to the example code.
 
-* ?
+## 1
+* The player ship should no longer be able to pass through alien ships.
+* When the game restarts, set the alien speeds back to their original values,
+  so that the aliens ships to not move faster and faster with each restart.
+
+## 2
+* Allow the player ship to move forward.
+
+## 3
+* Change the control keys from arrow keys to AWSD.
+
+## 4
+* Change mouse click to fire and space to restart game at game over.
+
+## 5
+* Rotate the ship based on where the mouse is.
+
+## 6
+* Replace lives with HP.
+
 
 ## Instructions
 
