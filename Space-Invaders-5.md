@@ -3,7 +3,7 @@
 This activity add modifications to your solution to the space-invaders-4 assignment.
 In particular, you need to make the following change.
 
-* Change mouse click to fire and space to restart game at game over.
+* Rotate the ship with the mouse so that the player can fire in any direction.
 
 ## Instructions
 
