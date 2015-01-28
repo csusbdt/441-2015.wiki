@@ -16,11 +16,11 @@
 14. <s>[[Platformer Basics]]  Optional</s>
 15. <s>[[Create from Objects]] Optional</s>
 15. [[Space Invaders 1]]
-16. [[Space Invaders 1]]
-17. [[Space Invaders 1]]
-18. [[Space Invaders 1]]
-19. [[Space Invaders 1]]
-20. [[Space Invaders 1]]
+16. [[Space Invaders 2]]
+17. [[Space Invaders 3]]
+18. [[Space Invaders 4]]
+19. [[Space Invaders 5]]
+20. [[Space Invaders 6]]
 
 ## Links
 
