@@ -13,14 +13,14 @@
 11. [[Image Follow Input]]
 12. [[Tween an Image]]
 13. [[Animation Events]]
-14. <s>[[Platformer Basics]]  Optional</s>
-15. <s>[[Create from Objects]] Optional</s>
-15. [[Space Invaders 1]]
-16. [[Space Invaders 2]]
-17. [[Space Invaders 3]]
-18. [[Space Invaders 4]]
-19. [[Space Invaders 5]]
-20. [[Space Invaders 6]]
+xx. <s>[[Platformer Basics]]  Optional</s>
+xx. <s>[[Create from Objects]] Optional</s>
+14. [[Space Invaders 1]]
+15. [[Space Invaders 2]]
+16. [[Space Invaders 3]]
+17. [[Space Invaders 4]]
+18. [[Space Invaders 5]]
+19. [[Space Invaders 6]]
 
 ## Links
 
