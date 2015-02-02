@@ -12,7 +12,7 @@ the click-on-an-image example code.
 
 ## Instructions
 
-Run the Web server program that you created in the Phaser examples folder.
+Run [the Web server program that you created in the Phaser examples folder](Phaser Examples).
 View the example in your browser and study the source code that appears under the game canvas.
 
 Create folder ~/441/click-on-an-image to contain the files for this activity.
