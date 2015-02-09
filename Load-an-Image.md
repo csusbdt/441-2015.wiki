@@ -60,6 +60,8 @@ Verify that you can load your Web page through the server by going to [[http://l
 ## Experiment with the Load-an-Image Example
 
 Copy a non-compressed version of Phaser into the root of your repository.
+(The following shows how to do this in OS X and Linux.
+Under Windows, use a different command or process.)
 
     cp ~/phaser/build/phaser.js ~/441/
 
