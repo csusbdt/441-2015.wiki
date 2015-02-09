@@ -79,11 +79,11 @@ Within this folder, create `index.html` with the following contents.
 </html>
 ~~~
 
-Paste the code for the _load an image_ Phaser example into a new file 
-named `game.js` and place it under `~/441/load-an-image/`.
 You should start up the server for Phaser examples, which you created in the previous assignment,
 and browse to the _Load an Image_ example.
 You can find the example code at the bottom of the example Web page.
+Paste the code for the _load an image_ Phaser example into a new file 
+named `game.js` and place it under `~/441/load-an-image/`.
 
 Add an image to ~/441/load-an-image/ and modify game.js so that it loads that image.
 
