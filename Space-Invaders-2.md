@@ -3,7 +3,7 @@
 This activity add modifications to your solution to the space-invaders-1 assignment.
 In particular, you need to make the following change.
 
-* Allow the player ship to move forward.
+* Allow the player ship to move forward and backward.
 
 ## Instructions
 
