@@ -6,6 +6,8 @@ In particular, you need to make the following changes to the example code.
 * The player ship should no longer be able to pass through alien ships.
 * When the game restarts, set the alien speeds back to their original values,
   so that the aliens ships to not move faster and faster with each restart.
+* When you destroy the last ship and get a victory screen, if there an enemy bullet hits
+  your ship, it triggers a game over screen if your lives go to zero.  Fix this bug.
 
 ## Instructions
 
