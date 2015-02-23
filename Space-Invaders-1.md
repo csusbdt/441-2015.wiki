@@ -6,11 +6,10 @@ In particular, you need to make the following changes to the example code.
 * The player ship should no longer be able to pass through alien ships.
   Instead, collision with an enemy ship destroys the enemy ship and reduces the player
   lives by one.
-* When the game restarts, set the alien speeds back to their original values,
-  so that the aliens ships to not move faster and faster with each restart.
 * When you destroy the last ship and get a victory screen, if a remaining enemy bullet hits
-  your ship and makes your lives go to zero, it triggers a game over screen. Change this
-  so that the moment you kill the last invader, you clear the screen of enemy bullets.
+  your ship and makes your lives go to zero, it triggers a game over screen. This is a bug
+  in the example code.  Find and fix the bug so that the moment you kill the last invader,
+  you clear the screen of enemy bullets.
 
 ## Instructions
 
