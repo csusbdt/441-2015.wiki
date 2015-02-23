@@ -3,7 +3,9 @@
 This activity add modifications to your solution to the space-invaders-1 assignment.
 In particular, you need to make the following change.
 
-* Allow the player ship to move forward and backward.
+* The player ship should no longer be able to pass through alien ships.
+  Instead, collision with an enemy ship destroys the enemy ship and reduces the player
+  lives by one.
 
 ## Instructions
 
