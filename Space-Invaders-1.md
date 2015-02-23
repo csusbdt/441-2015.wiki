@@ -3,6 +3,7 @@
 This activity has you experiment with the space-invaders example.
 In particular, you need to make the following changes to the example code.
 
+* Allow the player ship to move forward and backward.
 * When you destroy the last ship and get a victory screen, if a remaining enemy bullet hits
   your ship and makes your lives go to zero, it triggers a game over screen. This is a bug
   in the example code.  Find and fix the bug so that the moment you kill the last invader,
