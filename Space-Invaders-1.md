@@ -8,6 +8,7 @@ In particular, you need to make the following changes to the example code.
   your ship and makes your lives go to zero, it triggers a game over screen. This is a bug
   in the example code.  Find and fix the bug so that the moment you kill the last invader,
   you clear the screen of enemy bullets.
+* The example code loads an asset that is never used; remove this unnecessary code.
 
 ## Instructions
 
