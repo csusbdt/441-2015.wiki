@@ -15,7 +15,8 @@ when the user taps the right half, the player ship fires.
 
 * Make the game work on phones. 
   Run [the multi-touch Phaser example](http://examples.phaser.io/_site/view_full.html?d=input&f=multi+touch.js&t=multi%20touch)
-  to get started.
+  to get started.  Hint: maybe look at [the source code for Phaser.Utils.Debug.Pointer](http://docs.phaser.io/Debug.js.html#sunlight-1-line-306).
+
 
 ## Instructions
 
