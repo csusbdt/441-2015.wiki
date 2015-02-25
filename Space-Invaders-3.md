@@ -3,7 +3,15 @@
 This activity add modifications to your solution to the space-invaders-2 assignment.
 In particular, you need to make the following change.
 
-* Change the control keys from arrow keys to AWSD.
+* <s>Change the control keys from arrow keys to AWSD.</s>
+
+* Make the game playable on phones in the following way. 
+
+Divide the screen into a left half and a right half.
+Use the left side of the screen to control the motion of the ship;
+use the code from the multi-touch Phaser example to implement this.
+Use the right side of the screen to fire;
+when the user taps the right half, the player ship fires.
 
 ## Instructions
 
