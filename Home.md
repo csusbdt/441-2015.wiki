@@ -17,9 +17,9 @@
     * <s>[[Create from Objects]] Optional</s>
 14. [[Space Invaders 1]]
 15. [[Space Invaders 2]]
-16. [[Space Invaders 3]]
-17. [[Space Invaders 4]]
-18. [[Space Invaders 5]]
+16. [[Space Invaders 3]] Under revision
+17. <s>[[Space Invaders 4]]</s>
+18. <s>[[Space Invaders 5]]</s>
 19. [[Space Invaders 6]]
 
 ## Links
