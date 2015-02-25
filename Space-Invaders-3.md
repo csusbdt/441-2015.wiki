@@ -5,13 +5,17 @@ In particular, you need to make the following change.
 
 * <s>Change the control keys from arrow keys to AWSD.</s>
 
-* Make the game playable on phones in the following way. 
-
+* <s>Make the game playable on phones in the following way. 
 Divide the screen into a left half and a right half.
 Use the left side of the screen to control the motion of the ship;
 use the code from the multi-touch Phaser example to implement this.
 Use the right side of the screen to fire;
 when the user taps the right half, the player ship fires.
+</s>
+
+* Make the game work on phones. 
+  Run [the multi-touch Phaser example](http://examples.phaser.io/_site/view_full.html?d=input&f=multi+touch.js&t=multi%20touch)
+  to get started.
 
 ## Instructions
 
