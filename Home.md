@@ -19,8 +19,8 @@
 15. [[Space Invaders 2]]
 16. [[Space Invaders 3]] Under revision -- get to work on mobile (maybe use https://github.com/RocketshipGames/phaser-fullscreen)
 17. <s>[[Space Invaders 4]]</s> Add sound.
-18. <s>[[Space Invaders 5]]</s>
-19. [[Space Invaders 6]]
+18. <s>[[Space Invaders 5]]</s> Learn how to use [Texture Packer](http://www.codeandweb.com/texturepacker)
+19. [[Space Invaders 6]] Learn how to use the Tiled Editor.
 
 ## Links
 
