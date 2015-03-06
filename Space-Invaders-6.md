@@ -3,7 +3,7 @@
 This activity add modifications to your solution to the space-invaders-5 assignment.
 In particular, you need to make the following change.
 
-* Replace lives with HP.
+* Solve existing problems and improve the playability of the game.
 
 ## Instructions
 
@@ -14,6 +14,12 @@ edit ~/441/index.html to include a link to the new folder.
 Your code should be free of errors and adhere to the course readability criteria described in the syllabus.
 
 ## Hints
+
+Here are some problems with the game:
+ 
+* When enemy ships move off screen, they are still firing at the player
+  but the player can do nothing about it.
+* The player ship can move out of the screen.
 
 Refer to the [Phaser API Documentation](http://docs.phaser.io/).
 
