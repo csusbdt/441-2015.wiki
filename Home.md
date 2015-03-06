@@ -16,9 +16,9 @@
 14. [[Space Invaders 1]]
 15. [[Space Invaders 2]]
 16. [[Space Invaders 3]] Fullscreen and state-based code.
-17. [[Space Invaders 4]] mobile support.
-18. <s>[[Space Invaders 5]]</s>
-19. [[Space Invaders 6]] 
+17. [[Space Invaders 4]] Add mobile support.
+18. [[Space Invaders 5]] Add sound.
+19. [[Space Invaders 6]] Open-ended project.
 
 Other ideas:
 
