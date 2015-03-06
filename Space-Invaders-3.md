@@ -1,6 +1,6 @@
 ## Overview
 
-This activity add modifications to your solution to the space-invaders-2 assignment.
+This activity adds modifications to your solution to the space-invaders-2 assignment.
 In particular, you need to make the following change.
 
 * Use [phaser-fullscreen](https://github.com/RocketshipGames/phaser-fullscreen) as a basis
