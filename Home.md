@@ -13,7 +13,7 @@
 11. [[Image Follow Input]]
 12. [[Tween an Image]]
 13. [[Animation Events]]
-14. [[Space Invaders 1]]
+14. [[Space Invaders 1]] Fix minor bug.
 15. [[Space Invaders 2]] Collide with enemies.
 16. [[Space Invaders 3]] Fullscreen and state-based code.
 17. [[Space Invaders 4]] Add mobile support.
