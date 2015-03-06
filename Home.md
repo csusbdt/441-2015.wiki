@@ -17,11 +17,15 @@
     * <s>[[Create from Objects]] Optional</s>
 14. [[Space Invaders 1]]
 15. [[Space Invaders 2]]
-16. [[Space Invaders 3]] Under revision -- get to work on mobile (maybe use https://github.com/RocketshipGames/phaser-fullscreen) and https://developer.mozilla.org/en-US/docs/Games/Workflows/HTML5_Gamedev_Phaser_Device_Orientation
-17. <s>[[Space Invaders 4]]</s> Add sound.
-18. <s>[[Space Invaders 5]]</s> Learn how to use [Texture Packer](http://www.codeandweb.com/texturepacker)
-19. [[Space Invaders 6]] Learn how to use the Tiled Editor.
-20. [[States]]
+16. [[Space Invaders 3]] Fullscreen and state-based code.
+17. [[Space Invaders 4]] mobile support.
+18. <s>[[Space Invaders 5]]</s>
+19. [[Space Invaders 6]] 
+
+Other ideas:
+1. Learn how to use [Texture Packer](http://www.codeandweb.com/texturepacker).
+2. Learn how to use the Tiled Editor.
+
 
 ## Links
 
