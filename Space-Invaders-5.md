@@ -1,9 +1,9 @@
 ## Overview
 
-This activity add modifications to your solution to the space-invaders-4 assignment.
+This activity adds modifications to your solution to the space-invaders-4 assignment.
 In particular, you need to make the following change.
 
-* Rotate the ship with the mouse so that the player can fire in any direction.
+* Add sound to the game.
 
 ## Instructions
 
