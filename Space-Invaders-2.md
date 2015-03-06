@@ -1,6 +1,6 @@
 ## Overview
 
-This activity add modifications to your solution to the space-invaders-1 assignment.
+This activity adds modifications to your solution to the space-invaders-1 assignment.
 In particular, you need to make the following change.
 
 * The player ship should no longer be able to pass through alien ships.
