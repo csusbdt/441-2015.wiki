@@ -1,6 +1,6 @@
 ## Overview
 
-This activity add modifications to your solution to the space-invaders-5 assignment.
+This activity adds modifications to your solution to the space-invaders-5 assignment.
 In particular, you need to make the following change.
 
 * Solve existing problems and improve the playability of the game.
