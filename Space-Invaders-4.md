@@ -1,6 +1,6 @@
 ## Overview
 
-This activity add modifications to your solution to the space-invaders-3 assignment.
+This activity adds modifications to your solution to the space-invaders-3 assignment.
 In particular, you need to make the following change.
 
 * Get the space invaders game working well on phones. 
