@@ -14,21 +14,25 @@
 
 ## Course Format
 
-This course is 100% Web-­based with an optional weekly meeting on campus. There are no exams. All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which is maintained on [the course website](http://github.com/csusbdt/405-2015/wiki).
+I will present course topics in lecture.  I will give quizzes and a final exam to assess your learning on course topics.  The lab periods will be used for activities that strengthen your understanding of the topics presented in lecture.
 
-<!--In addition to the optional weekly meetings, you can communicate with the class as a whole by posting to the CSUSB CSE 405 Winter 2015 Google Group.-->
+All required work is detailed in the course schedule, published on the Web. I will announced in class any changes to required work, points, deadlines and quiz dates.
+
+You will maintain your work on assignments in a remote Git repository that I will set up for you. Only you and I will have access to your repository. I will evaluate your work by looking at your source code, building it and testing it.
+
+All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which is maintained on [the course website](http://github.com/csusbdt/441-2015/wiki).
 
 You will maintain your work in a remote Git repository that I will set up for you. Only you and I will have access to your repository. I will evaluate your work by looking at your source code in addition to accessing your deployed application code from a browser.
 
 ## System Requirements
 
-You can do all required work in this course using any of the three common operating systems: Windows, Mac OS X and Linux. All required software can be downloaded and installed for free. It is probably more convenient to complete the course assignments using a personal computer. However, computers are available in JB 358 and JB 359 that you can also use. The open times for accessing these labs is available from the CSE website or by contacting the CSE main office.
+You can do all required work in this course using any of the three common operating systems: Windows, Mac OS X and Linux. All required software can be downloaded and installed for free.
 
 ## Course Goals
 
-The goal of this course is to increase your understanding of server programming. Certain topics covered in this course are common to all server programming problems, such as communication protocols, authentication, security, database access, and logging. Other topics are specific to the development environments of individual projects, such as Git, Android SDK, Javascript, Node.js, and PostgreSQL. Therefore, the course encourages the acquisition of knowledge that is common to all server programming problems while developing specialized skills.
-
-The techniques that you learn in this course for building Web applications can be applied to solve a larger set of programming problems that rely on the HTTP protocol, including native desktop and mobile applications that store application state in the cloud and interact with other users and systems.
+* Students will learn how to develop games for both desktop and mobile operating systems.
+* Students will improve their programming abilities.
+* Students will progress with one or more projects in their career portfolios.
 
 ## Learning Objectives
 
@@ -38,6 +42,44 @@ The techniques that you learn in this course for building Web applications can b
 * Learn to use both documented-oriented and relational databases for server-side persistence.
 * Learn to deploy mobile and desktop applications using scalable cloud computing services.
 * Learn to code defensively to avoid common security problems.
+
+## Rationale
+
+This course teaches you how to create HTML5 games.
+I chose this focus for the following reasons:
+
+* HTML5 games is a niche market that is just starting to open up.
+* Learning Javascript will increase student employability because it is a language widely used throughout the tech industry.
+
+Here are two recent business articles that discuss HTML5 games.
+
+* [Article on marketing HTML5 games](http://www.photonstorm.com/game-development/business/insert-coin-to-continue-the-html5-game-sponsorship-market)
+* [Buy and sell HTML5 game licenses](http://www.marketjs.com/)
+
+This course covers the use of the [Phaser](https://github.com/photonstorm/phaser) library.
+I chose Phaser for the following reasons.
+
+* The developers of Phaser are focused on mobile browser support as their priority target platform.
+* Phaser is being actively developed.
+* The documentation and example code are good.
+* It's under the MIT open source license.
+
+## Desktop version
+
+It is possible to wrap an HTML5 game into a desktop application.
+One approach is to use the open source project [node-webkit](https://github.com/rogerwang/node-webkit).
+But we will not cover this in this course.
+
+## How to submit work
+
+In general, each assignment in the course will correspond to a folder in your git repository.
+You submit work by pushing this assignment folder into your remote Git repository
+and then sending me an email to let me know you are submitting the assignment.
+
+I will keep track of your progress in this course with a 
+[grade sheet](https://docs.google.com/spreadsheet/pub?key=0Aq3la2PXzB0YdE1jZWVPNVVSQWlQdzhwdHUxaGlOVUE&single=true&gid=1&output=html),
+which has a public view that you can check to see your progress.
+
 
 ## Labs/Assignments
 
