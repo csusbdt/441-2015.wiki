@@ -22,7 +22,9 @@ You will maintain your work on assignments in a remote Git repository that I wil
 
 All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which is maintained on [the course website](http://github.com/csusbdt/441-2015/wiki).
 
-You will maintain your work in a remote Git repository that I will set up for you. Only you and I will have access to your repository. I will evaluate your work by looking at your source code in addition to accessing your deployed application code from a browser.
+You will maintain your work in a remote Git repository that I will set up for you. Only you and I will have access to your repository. I will evaluate your work by looking at your source code in addition to accessing your deployed application code from a browser.  I will keep track of your progress in this course with a 
+[grade sheet](https://docs.google.com/spreadsheet/pub?key=0Aq3la2PXzB0YdE1jZWVPNVVSQWlQdzhwdHUxaGlOVUE&single=true&gid=1&output=html),
+which has a public view that you can check to see your progress.
 
 ## System Requirements
 
@@ -69,17 +71,6 @@ I chose Phaser for the following reasons.
 It is possible to wrap an HTML5 game into a desktop application.
 One approach is to use the open source project [node-webkit](https://github.com/rogerwang/node-webkit).
 But we will not cover this in this course.
-
-## How to submit work
-
-In general, each assignment in the course will correspond to a folder in your git repository.
-You submit work by pushing this assignment folder into your remote Git repository
-and then sending me an email to let me know you are submitting the assignment.
-
-I will keep track of your progress in this course with a 
-[grade sheet](https://docs.google.com/spreadsheet/pub?key=0Aq3la2PXzB0YdE1jZWVPNVVSQWlQdzhwdHUxaGlOVUE&single=true&gid=1&output=html),
-which has a public view that you can check to see your progress.
-
 
 ## Labs/Assignments
 
