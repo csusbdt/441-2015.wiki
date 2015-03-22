@@ -5,6 +5,8 @@ In particular, you need to make the following change.
 
 * Add sound to the game.
 
+Note that the stock Android browser will not play sound with an Android OS less than v5.0.
+
 ## Instructions
 
 Setup your development environment similarly to the other Phaser experiments;
