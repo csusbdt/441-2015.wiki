@@ -32,18 +32,16 @@ You can do all required work in this course using any of the three common operat
 
 ## Course Goals
 
-* Students will learn how to develop games for both desktop and mobile operating systems.
 * Students will improve their programming abilities.
+* Students will learn how to develop games for both desktop and mobile browsers.
 * Students will progress with one or more projects in their career portfolios.
 
 ## Learning Objectives
 
-* Learn to use ajax and DOM manipulation to create single-page Web apps.
+* Learn the Javascript language.
+* Learn the Phaser API.
+* Learn how to implement object-oriented code in Javascript.
 * Learn to develop Web-based mobile applications.
-* Learn to develop server-side logic in Javascript using Node.js.
-* Learn to use both documented-oriented and relational databases for server-side persistence.
-* Learn to deploy mobile and desktop applications using scalable cloud computing services.
-* Learn to code defensively to avoid common security problems.
 
 ## Rationale
 
