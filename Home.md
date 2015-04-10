@@ -24,8 +24,8 @@
 ## Links
 
 * [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-* [Phaser Examples](http://phaser.io/examples)
-* [Phaser Examples on localhost](http://localhost:4000/)
-* [Your Experiments on localhost](http://localhost:5000/)
 * [Phaser Documentation](http://docs.phaser.io/)
+* [Phaser Examples](http://phaser.io/examples)
+* [Phaser Examples on localhost:4000](http://localhost:4000/)
+* [Your Experiments on localhost:5000](http://localhost:5000/)
 * [Games built with Phaser](http://pgl.ilinov.eu/)
