@@ -30,5 +30,5 @@
 * [Your Experiments on localhost:5000](http://localhost:5000/)
 * [Open Game Art](http://opengameart.org/)
 * [Bitmap Font Generator](http://kvazars.com/littera/)
-* [Sound Effects Generator](http://www.bfxr.net/)
+* [Simple Sound Effects Generator](http://www.superflashbros.net/as3sfxr/), [Complex Sound Effects Generator](http://www.bfxr.net/)
 * [Phaser Cheatsheet](http://invrse.co/phaser-cheatsheet/)
