@@ -29,6 +29,6 @@
 * [Phaser Examples on localhost:4000](http://localhost:4000/)
 * [Your Experiments on localhost:5000](http://localhost:5000/)
 * [Open Game Art](http://opengameart.org/)
-* [Bitmap Font Generator](http://kvazars.com/littera/)
+* [Bitmap Font Generator](http://kvazars.com/littera/).  See [Using Littera with Phaser.io](http://www.paolodistefano.com/2015/03/16/using-littera-with-phaser/).
 * [Simple Sound Effects Generator](http://www.superflashbros.net/as3sfxr/), [Complex Sound Effects Generator](http://www.bfxr.net/)
 * [Phaser Cheatsheet](http://invrse.co/phaser-cheatsheet/)
