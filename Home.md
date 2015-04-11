@@ -28,4 +28,4 @@
 * [Phaser Examples](http://phaser.io/examples)
 * [Phaser Examples on localhost:4000](http://localhost:4000/)
 * [Your Experiments on localhost:5000](http://localhost:5000/)
-* [Games built with Phaser](http://pgl.ilinov.eu/)
+* [Open Game Art](http://opengameart.org/)
