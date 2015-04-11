@@ -29,3 +29,4 @@
 * [Phaser Examples on localhost:4000](http://localhost:4000/)
 * [Your Experiments on localhost:5000](http://localhost:5000/)
 * [Open Game Art](http://opengameart.org/)
+* [Sprite Fonts Generator](http://kvazars.com/littera/)
