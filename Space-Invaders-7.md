@@ -1,7 +1,9 @@
 ## Overview
 
 This activity is open-ended. The main objective is to
-learn new techniques by improving the game.
+learn new techniques by improving the space invaders game.
+Alternatively, you can develop an entirely different type of game.
+If you want to do this, then let me know what you want to develop.
 
 ## Instructions
 
