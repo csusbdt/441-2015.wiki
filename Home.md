@@ -40,6 +40,7 @@
 
 ## Miscellaneous
 
+<p>How to load Phaser through a CDN?<p>
 <pre>
 &lt;script src="http://cdn.jsdelivr.net/phaser/2.3.0/phaser.min.js">&lt;/script>
 </pre>
