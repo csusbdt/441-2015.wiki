@@ -37,6 +37,7 @@
 
 * [April 16: Javascript, Phaser](http://youtu.be/iDqp9QLrTXY)
 * [April 23: Phaser Cheatsheet](http://youtu.be/570HwwDcjTc)
+* [April 30: Phaser](http://youtu.be/aLTCbnNh7TI)
 
 ## Miscellaneous
 
