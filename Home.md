@@ -38,3 +38,9 @@
 * [April 16: Javascript, Phaser](http://youtu.be/iDqp9QLrTXY)
 * [April 23: Phaser Cheatsheet](http://youtu.be/570HwwDcjTc)
 
+## Miscellaneous
+
+<pre>
+<script src="http://cdn.jsdelivr.net/phaser/2.3.0/phaser.min.js"></script>
+</pre>
+
