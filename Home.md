@@ -41,6 +41,6 @@
 ## Miscellaneous
 
 <pre>
-<script src="http://cdn.jsdelivr.net/phaser/2.3.0/phaser.min.js"></script>
+&lt;script src="http://cdn.jsdelivr.net/phaser/2.3.0/phaser.min.js">&lt;/script>
 </pre>
 
