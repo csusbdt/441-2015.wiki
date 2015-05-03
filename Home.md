@@ -25,6 +25,7 @@
 
 * [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 * [Phaser Documentation](http://docs.phaser.io/)
+* [PIXI Documentation](http://www.goodboydigital.com/pixijs/docs)
 * [Phaser Examples](http://phaser.io/examples)
 * [Phaser Examples on localhost:4000](http://localhost:4000/)
 * [Your Experiments on localhost:5000](http://localhost:5000/)
