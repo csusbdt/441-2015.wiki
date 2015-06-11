@@ -47,3 +47,13 @@
 &lt;script src="http://cdn.jsdelivr.net/phaser/2.3.0/phaser.min.js">&lt;/script>
 </pre>
 
+<p>Setting collision boundaries</p>
+<pre>
+// Assume that c is a sprite
+c.body.setSize(w, h, offset_x, offset_y);
+
+// To see the collision box, do the following:
+function render() {
+   game.debug.body(c);
+}
+</pre>
