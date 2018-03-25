@@ -8,8 +8,7 @@
   <dt>Instructor</dt>      <dd>Dr. David Turner</dd>
   <dt>Email</dt>           <dd>dturner@csusb.edu</dd>
   <dt>Office hours</dt>    <dd>Mon 3:30 - 4:30, Tue 1:30 - 4:30 (JB 340)</dd>
-  <dt>Course website</dt>  <dd><a href="http://github.com/csusbdt/441-2015/wiki">http://github.com/csusbdt/441-2015/wiki</a><dd>
-  <dt>Grade Sheet</dt>     <dd><a href="https://docs.google.com/spreadsheets/d/1Elu48efkfB8ynfJH0bJeuqpydCIMs5-_rRqjdAU26h4/pubhtml?gid=1&single=true">grade sheet</a></dd>
+  <dt>Course website</dt>  <dd><a href="http://github.com/csusbdt/441-2015/wiki">http://github.com/csusbdt/441-2015/wiki</a></dd>
 </dl>
 
 ## Course Format
